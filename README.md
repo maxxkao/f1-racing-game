@@ -1,7 +1,7 @@
 # f1-racing-game
 🏎️ F1 Racing Game — Wireframe Edition
 
-> Open this page at [maxxkao.github.io/f1-racing-game/](maxxkao.github.io/f1-racing-game/)
+> Open this page at [https://maxxkao.github.io/f1-racing-game/](https://maxxkao.github.io/f1-racing-game/)
 
 A single-file, browser-based wireframe F1 racing game with a built-in track editor, 8-car AI grid, cyberpunk skyline, and zero build steps. Just open the HTML file and race.
 
