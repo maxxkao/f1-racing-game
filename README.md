@@ -1,3 +1,5 @@
+<img width="1184" height="825" alt="螢幕擷取畫面 2026-09-01 134142" src="https://github.com/user-attachments/assets/8efd17e3-430d-4d03-80e3-35d7ff70ccc4" />
+<img width="1181" height="841" alt="螢幕擷取畫面 2026-09-01 134319" src="https://github.com/user-attachments/assets/9cee21df-6b7e-43e7-bd8d-d2e3f3346093" />
 # f1-racing-game
 🏎️ F1 Racing Game — Wireframe Edition
 
